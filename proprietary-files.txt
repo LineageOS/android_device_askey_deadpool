@@ -57,7 +57,9 @@ vendor/lib/lib_android_keymaster_keymint_utils.so:vendor/lib/lib_android_keymast
 vendor/lib/libcppcose_rkp.so:vendor/lib/libacppcose_rkp.so;FIX_SONAME|ac45684912c71da61422666f6fa22180a5a869f9|fdc158223c0bc989af0ef6b2ee3b58c042e117f8
 vendor/lib/libkeymint.so:vendor/lib/libakeymint.so;FIX_SONAME|1bf5564f7af1cbf3aecbdb2824667774b858a939|1d687ac351fc08e6689a51d97fdd625ca03137bb
 vendor/lib/libkeymint_remote_prov_support.so:vendor/lib/libakeymint_remote_prov_support.so;FIX_SONAME|e0b65f6fe69dd92e6c991821f94b86e56bb48d8f|1bfd7376403fe06f1a9abb1d0b3f27614e481454
-vendor/lib/libtee_load_video_fw.so|263e2226a532fdfb69365521f97a71f19ce72db4
+
+## TEE Video Firmware
+vendor/lib/libtee_load_video_fw.so
 
 ## TEE Applets
 vendor/lib/teetz/2c1a33c0-44cc-11e5-bc3b-0002a5d5c51b.ta
@@ -72,3 +74,9 @@ vendor/etc/wifi/4356/fw_bcm4356a2_ag.bin:vendor/lib/firmware/fw_bcm4356a2_ag.bin
 vendor/etc/wifi/4356/fw_bcm4356a2_ag_apsta.bin:vendor/lib/firmware/fw_bcm4356a2_ag_apsta.bin
 vendor/etc/wifi/4356/fw_bcm4356a2_ag_p2p.bin:vendor/lib/firmware/fw_bcm4356a2_ag_p2p.bin
 vendor/etc/wifi/4356/nvram_ap6356.txt:vendor/lib/firmware/nvram_ap6356.txt
+
+## Widevine DRM
+vendor/bin/hw/android.hardware.drm@1.4-service.widevine;OVERRIDES=com.google.android.widevine.nonupdatable
+vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc
+vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml
+vendor/lib/libwvhidl.so
