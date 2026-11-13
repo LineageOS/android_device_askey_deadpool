@@ -38,12 +38,14 @@ vendor/lib/libplayreadymediadrmplugin.so|9cd2217323f16b513773fa893af80cef7a80e09
 
 ## TEE - from Dynalink/sti6130d350/sti6130d350:14/UKG3.240613.001/20250327:user/release-keys
 vendor/bin/hw/android.hardware.security.keymint-service.amlogic|d5dbfc1fe17de008a04e173b8497605dd7de4d08|2a6b11f394bb7dda3601e5ece339ac5ea4bcd676
+vendor/bin/hdcp_tx22|73e39cf046f3dc227d782892315f9d4ddca3b14c
 vendor/bin/tee-supplicant|c8a77ba315bad9a48add1258583d3e963c7c8cee
 vendor/bin/tee_hdcp|bb30dc0d85815c834517b17680db01fde4f3a3c1
 vendor/bin/tee_key_inject|22bdf73c78dbc4f737cac058fb4be0b039f44c11
 vendor/bin/tee_preload_fw|1c0005747cf65ea671b35b54390c0ba243691781
 vendor/bin/tee_provision|5da92d6a72aad6b942744b281b29b5baa4a1a305
 vendor/etc/init/android.hardware.security.keymint-service.amlogic.rc|c0d12ddad0ee0d0a20e3a3b272e8724c384b5de6
+vendor/etc/init/hdcp_tx22.rc|fbe074a4ebfdd6755307c6bad8773b7ccd6d4889
 vendor/etc/init/tee-supplicant.rc|7fa12e8b43226317ae95c50473225c61563d35cf
 vendor/etc/init/tee_hdcp.rc|a8998cc2215d5ba5bfdf922b9e8b3e2ff25246a4
 vendor/etc/init/tee_key_inject.rc|27c21a1fd51196385cfbca8ecf80e2487def18df
