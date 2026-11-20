@@ -25,6 +25,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
+    'device/amlogic/g12-common/compat/drm',
     'vendor/amlogic/g12-common',
 ]
 
@@ -40,6 +41,8 @@ blob_fixups: blob_fixups_user_type = {
          .replace_needed('libbase.so', 'libbase-v33.so'),
     'vendor/lib/egl/libGLES_mali.so': blob_fixup()
         .replace_needed('android.hardware.graphics.common-V4-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
+    'vendor/lib/libsecmem.so': blob_fixup()
+        .add_needed('libsecmem_shim.so'),
 }  # fmt: skip
 
 extract_fns: extract_fns_user_type = {

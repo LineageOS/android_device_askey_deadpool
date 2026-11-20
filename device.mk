@@ -10,6 +10,11 @@ PRODUCT_PACKAGES += \
 $(call soong_config_set,brcm_libbt,bdroid_buildcfg_include_dir,$(LOCAL_PATH)/bluetooth/include)
 $(call soong_config_set,brcm_libbt,custom_bt_config,//$(LOCAL_PATH):vnd_deadpool.txt)
 
+## DRM
+PRODUCT_PACKAGES += \
+    liboemcrypto_shim \
+    libsecmem_shim
+
 ## Keylayout (IR)
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/keylayout/Vendor_0001_Product_0001.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/Vendor_0001_Product_0001.kl
@@ -17,6 +22,7 @@ PRODUCT_COPY_FILES += \
 ## Soong Namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
+    device/amlogic/g12-common/compat/drm \
     hardware/broadcom/libbt
 
 ## Inherit from the common tree product makefile

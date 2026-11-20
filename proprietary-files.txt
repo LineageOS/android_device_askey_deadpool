@@ -14,7 +14,7 @@ vendor/etc/drm/playready/bgroupcert.dat
 vendor/etc/drm/playready/zgpriv.dat
 vendor/etc/drm/playready/zgpriv_protected.dat
 vendor/lib/libamavutils.so
-vendor/lib/liboemcrypto.so
+vendor/lib/liboemcrypto.so:vendor/lib/liboemcrypto_vendor.so;FIX_SONAME
 vendor/lib/libsecmem.so
 
 ## Graphics - from Dynalink/sti6130d350/sti6130d350:14/UKG3.240613.001/20250327:user/release-keys
