@@ -42,7 +42,9 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib/egl/libGLES_mali.so': blob_fixup()
         .replace_needed('android.hardware.graphics.common-V4-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
     'vendor/lib/libsecmem.so': blob_fixup()
-        .add_needed('libsecmem_shim.so'),
+        .add_needed('libsecmem_shim.so')
+        .binary_regex_replace(b'Secure_V2_InitSecurePool\x00', b'Secure_V2_InitSecurePoo_\x00')
+        .binary_regex_replace(b'Secure_V2_UpdateFrameInfo\x00', b'Secure_V2_UpdateFrameInf_\x00'),
 }  # fmt: skip
 
 extract_fns: extract_fns_user_type = {
