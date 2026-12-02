@@ -6,6 +6,7 @@ product/etc/permissions/privapp-permissions-deadpool.xml
 product/priv-app/DeadpoolService/DeadpoolService.apk
 
 ## Bluetooth Firmware
+vendor/etc/bluetooth/BCM4354.hcd
 vendor/etc/bluetooth/bcm43569a2.hcd
 
 ## DRM
