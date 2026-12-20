@@ -26,6 +26,7 @@ from extract_utils.main import (
 
 namespace_imports = [
     'device/amlogic/g12-common/compat/drm',
+    'hardware/amlogic',
     'vendor/amlogic/g12-common',
 ]
 
