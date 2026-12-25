@@ -25,11 +25,6 @@ odm/etc/firmware/firmware.le
 odm/etc/tvconfig/pq/pq.db
 odm/etc/tvconfig/pq/pq_default.ini
 
-## OEM Lock - from Dynalink/sti6130d350/sti6130d350:14/UKG3.240613.001/20250327:user/release-keys
-vendor/bin/hw/android.hardware.oemlock@1.0-service.droidlogic|d5f84f41700aee5ce997876cbd82a8c5cf13f3f6
-vendor/etc/init/android.hardware.oemlock@1.0-service.droidlogic.rc|10006f9f9c305fdf33ed0bc8745f56fc81bb78e2
-vendor/etc/vintf/manifest/android.hardware.oemlock@1.0-service.droidlogic.xml|629a939535c13d6742472ba7bc342c8b0f331f97
-
 ## Playready - from Dynalink/sti6130d350/sti6130d350:14/UKG3.240613.001/20250327:user/release-keys
 vendor/bin/hw/android.hardware.drm@1.4-service.playready|1e09090c42d99290b70c8cbc29312a680a434d19
 vendor/etc/init/android.hardware.drm@1.4-service.playready.rc|f96c2a3792ec7448ddc8a6560883f3db55851f51
