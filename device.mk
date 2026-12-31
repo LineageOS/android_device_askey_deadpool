@@ -17,6 +17,9 @@ PRODUCT_PACKAGES += \
 
 $(call soong_config_set_bool,amlogic_drm_compat,oemcrypto_v16,true)
 
+## Gatekeeper
+TARGET_SHIPS_GATEKEEPER_TA := false
+
 ## Keylayout (IR)
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/keylayout/Vendor_0001_Product_0001.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/Vendor_0001_Product_0001.kl
