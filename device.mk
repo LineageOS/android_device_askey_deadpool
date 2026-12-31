@@ -15,6 +15,8 @@ PRODUCT_PACKAGES += \
     liboemcrypto_shim \
     libsecmem_shim
 
+$(call soong_config_set_bool,amlogic_drm_shim,oemcrypto_v16,true)
+
 ## Keylayout (IR)
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/keylayout/Vendor_0001_Product_0001.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/Vendor_0001_Product_0001.kl
